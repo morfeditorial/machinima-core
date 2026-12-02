@@ -13,7 +13,7 @@
         "php": ">=8.4",
         "ext-ctype": "*",
         "ext-iconv": "*",
-        "dicebear/core": "^10.3",
+        "dicebear/core": "^11.0",
         "dicebear/styles": "^10.2",
         "doctrine/doctrine-bundle": "^3.2",
         "doctrine/doctrine-migrations-bundle": "^4.0",
