@@ -94,6 +94,20 @@
         </div>
     {% endif %}
 
+    <form method="post" action="{{ path('app_logout') }}" data-turbo="false" class="hide-on-tma">
+        <input type="hidden" name="_csrf_token" value="{{ csrf_token('logout') }}">
+        <button type="submit" class="w-full text-left font-inter flex items-center p-4 bg-surface rounded border-2 border-border mb-4 cursor-pointer transition-all shadow-brutal active:translate-brutal active:shadow-none text-danger">
+            <div class="w-12 h-12 rounded bg-surface flex items-center justify-center text-danger mr-4 shrink-0 border-2 border-border shadow-brutal-sm">
+                <i data-lucide="log-out" class="w-6 h-6 stroke-2"></i>
+            </div>
+            <div class="flex-1">
+                <div class="flex items-center text-lg font-bold mb-1 font-unbounded tracking-tight uppercase">Вийти</div>
+                <div class="text-sm text-primary mb-1 leading-normal font-semibold">Завершити поточну сесію</div>
+            </div>
+            <i data-lucide="chevron-right" class="text-muted w-6 h-6 stroke-2"></i>
+        </button>
+    </form>
+
 </div>
 
 
