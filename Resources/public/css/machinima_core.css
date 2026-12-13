@@ -73,6 +73,7 @@ a { text-decoration: none; color: inherit; }
 .text-3xl { font-size: 30px; line-height: 36px; }
 
 .uppercase { text-transform: uppercase; }
+.text-left { text-align: left; }
 .text-center { text-align: center; }
 .tracking-tight { letter-spacing: -0.02em; }
 .leading-none { line-height: 1; }
