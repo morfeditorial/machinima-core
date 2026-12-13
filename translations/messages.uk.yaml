@@ -12,6 +12,7 @@ common:
     unsupported_message: 'Цей застосунок призначено для використання в підтримуваному середовищі.'
     error_prefix: 'Помилка: '
     network_error: 'Помилка мережі'
+    loading: 'Завантаження'
 
 auth:
     login_title: 'Увійти'
@@ -49,6 +50,7 @@ post:
     save_error: 'Не вдалося зберегти'
     comment_placeholder: 'Написати коментар...'
     just_now: 'Зараз'
+    like_error_prefix: 'Помилка лайку: '
     network_error_step: 'Мережева помилка (крок: %step%): '
 
 notifications:

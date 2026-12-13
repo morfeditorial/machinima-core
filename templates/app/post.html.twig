@@ -152,6 +152,7 @@
     window.editModeId = null;
     const postI18n = {
         errorPrefix: '{{ 'common.error_prefix'|trans|e('js') }}',
+        likeErrorPrefix: '{{ 'post.like_error_prefix'|trans|e('js') }}',
         networkError: '{{ 'common.network_error'|trans|e('js') }}',
         networkErrorStep: '{{ 'post.network_error_step'|trans|e('js') }}',
         reply: '{{ 'post.reply'|trans|e('js') }}',
@@ -233,7 +234,7 @@
                     }
                 }
             } else if (!data.success && type !== 'view') {
-                alert('Помилка лайку: ' + data.error);
+                alert(postI18n.likeErrorPrefix + data.error);
             }
         } catch (e) {
             console.error('Interaction error at step ' + step + ':', e);

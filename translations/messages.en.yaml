@@ -12,6 +12,7 @@ common:
     unsupported_message: 'This application is intended for use in a supported environment.'
     error_prefix: 'Error: '
     network_error: 'Network error'
+    loading: 'Loading'
 
 auth:
     login_title: 'Sign in'
@@ -49,6 +50,7 @@ post:
     save_error: 'Failed to save'
     comment_placeholder: 'Write a comment...'
     just_now: 'Just now'
+    like_error_prefix: 'Like error: '
     network_error_step: 'Network error (step: %step%): '
 
 notifications:
