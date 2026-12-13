@@ -51,6 +51,15 @@ class InteractionController extends AbstractController
     #[Route('/user/{userId}/interactions', name: 'api_user_interactions', methods: ['GET'])]
     public function getUserInteractions(int $userId): JsonResponse
     {
+        $user = $this->getUser();
+        if (!$user instanceof User) {
+            return $this->json(['success' => false, 'error' => 'Unauthorized'], 401);
+        }
+
+        if ((int) $user->getId() !== $userId && !$this->isGranted('ROLE_MODERATOR')) {
+            return $this->json(['success' => false, 'error' => 'Forbidden'], 403);
+        }
+
         $result = $this->interactionService->getUserInteractions($userId);
 
         if (!$result) {
