@@ -2,6 +2,7 @@
 
 namespace Morfeditorial\MachinimaCoreBundle\Controller\Api;
 
+use Morfeditorial\MachinimaCoreBundle\Entity\User;
 use Morfeditorial\MachinimaCoreBundle\Service\Comment\CommentService;
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
 use Symfony\Component\HttpFoundation\JsonResponse;
@@ -31,11 +32,17 @@ class CommentController extends AbstractController
     #[Route('/projects/{id}/comments', name: 'api_add_comment', requirements: ['id' => '\d+'], methods: ['POST'])]
     public function addComment(int $id, Request $request): JsonResponse
     {
+        $user = $this->getUser();
+        if (!$user instanceof User) {
+            return $this->json(['success' => false, 'error' => 'Unauthorized'], 401);
+        }
+
         $body = json_decode($request->getContent(), true);
-        if (!$body || !isset($body['text'], $body['user_id'])) {
+        if (!$body || !isset($body['text']) || '' === trim((string) $body['text'])) {
             return $this->json(['success' => false, 'error' => 'Missing data'], 400);
         }
 
+        $body['user_id'] = $user->getId();
         $result = $this->commentService->addComment($id, $body);
 
         if (!$result) {

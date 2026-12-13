@@ -2,6 +2,7 @@
 
 namespace Morfeditorial\MachinimaCoreBundle\Controller\Api;
 
+use Morfeditorial\MachinimaCoreBundle\Entity\User;
 use Morfeditorial\MachinimaCoreBundle\Service\Interaction\InteractionService;
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
 use Symfony\Component\HttpFoundation\JsonResponse;
@@ -19,6 +20,11 @@ class InteractionController extends AbstractController
     #[Route('/interact', name: 'api_interact', methods: ['POST'])]
     public function interact(Request $request): JsonResponse
     {
+        $user = $this->getUser();
+        if (!$user instanceof User) {
+            return $this->json(['success' => false, 'error' => 'Unauthorized'], 401);
+        }
+
         $body = json_decode($request->getContent(), true);
 
         if (!isset($body['content_id'], $body['type'])) {
@@ -29,14 +35,10 @@ class InteractionController extends AbstractController
             return $this->json(['success' => false, 'error' => 'View tracking is now handled server-side'], 400);
         }
 
-        if (!isset($body['user_id'])) {
-            return $this->json(['success' => false, 'error' => 'User ID is required for liking/disliking'], 400);
-        }
-
         $result = $this->interactionService->interact(
             (int) $body['content_id'],
             (string) $body['type'],
-            (int) $body['user_id'],
+            (int) $user->getId(),
         );
 
         if (!$result) {

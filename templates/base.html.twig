@@ -83,6 +83,7 @@
 
     <script type="module" src="https://unpkg.com/@hotwired/turbo@8.0.4/dist/turbo.es2017-esm.js"></script>
     <script>
+        window.currentUserId = {{ app.user ? app.user.id : 'null' }};
         window.APP_CONFIG = {
             mercureUrl: '{{ mercure("machinima/updates")|escape("js") }}'
         };

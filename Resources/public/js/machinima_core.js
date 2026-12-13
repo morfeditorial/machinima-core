@@ -247,8 +247,7 @@ window.interactFeed = async function(contentId, type, btnElement) {
             credentials: 'same-origin',
             body: JSON.stringify({
                 content_id: contentId,
-                type: type,
-                user_id: window.currentUserId
+                type: type
             })
         });
         const data = await res.json();

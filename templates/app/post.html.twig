@@ -182,8 +182,7 @@
                 credentials: 'same-origin',
                 body: JSON.stringify({
                     content_id: window.postId,
-                    type: type,
-                    user_id: window.currentUserId
+                    type: type
                 })
             });
 
@@ -268,7 +267,7 @@
                 method: 'DELETE',
                 headers: { 'Content-Type': 'application/json' },
                 credentials: 'same-origin',
-                body: JSON.stringify({ user_id: currentUserId })
+                body: JSON.stringify({})
             });
             const data = await res.json();
             if (data.success) {
@@ -357,7 +356,7 @@
                     method: 'PUT',
                     headers: { 'Content-Type': 'application/json' },
                     credentials: 'same-origin',
-                    body: JSON.stringify({ user_id: currentUserId, text: text })
+                    body: JSON.stringify({ text: text })
                 });
             } else {
                 res = await fetch(`/api/projects/${postId}/comments`, {
@@ -365,7 +364,6 @@
                     headers: { 'Content-Type': 'application/json' },
                     credentials: 'same-origin',
                     body: JSON.stringify({
-                        user_id: currentUserId,
                         text: text,
                         parent_id: replyToId
                     })
