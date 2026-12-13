@@ -9,23 +9,16 @@ use Morfeditorial\MachinimaCoreBundle\Contract\PlatformUiContextProvider;
 use Morfeditorial\MachinimaCoreBundle\Service\PlatformAdapterRegistry;
 use Symfony\Bundle\SecurityBundle\Security;
 use Symfony\Component\HttpFoundation\RequestStack;
-use Symfony\Component\DependencyInjection\Attribute\AutowireIterator;
 use Twig\Extension\RuntimeExtensionInterface;
 
 class PlatformUiContextRuntime implements RuntimeExtensionInterface
 {
-    /** @var iterable<\Morfeditorial\MachinimaCoreBundle\Contract\SplashScreenInterface> */
-    private iterable $splashScreens;
-
     public function __construct(
         private PlatformUiContextProvider $provider,
         private PlatformAdapterRegistry $registry,
         private Security $security,
         private RequestStack $requestStack,
-        #[AutowireIterator('app.splash_screen')]
-        iterable $splashScreens,
     ) {
-        $this->splashScreens = $splashScreens;
     }
 
     public function getContext(): PlatformUiContext
@@ -90,22 +83,5 @@ class PlatformUiContextRuntime implements RuntimeExtensionInterface
     private function toPublicUrl(string $path): string
     {
         return '/' . ltrim($path, '/') . '?v=' . time();
-    }
-
-    /**
-     * @return list<array{platformName: string, templatePath: string}>
-     */
-    public function getSplashScreens(): array
-    {
-        $screens = [];
-        foreach ($this->splashScreens as $splash) {
-            $screens[] = [
-                'platformName' => $splash->getPlatformName(),
-                'templatePath' => $splash->getTemplatePath(),
-                'displayCondition' => $splash->getDisplayCondition(),
-            ];
-        }
-
-        return $screens;
     }
 }
