@@ -8,11 +8,13 @@ use Morfeditorial\MachinimaCoreBundle\Service\IdentityProviderRegistry;
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
 use Symfony\Component\HttpFoundation\Response;
 use Symfony\Component\Routing\Attribute\Route;
+use Symfony\Contracts\Translation\TranslatorInterface;
 
 final class LoginController extends AbstractController
 {
     public function __construct(
         private IdentityProviderRegistry $registry,
+        private TranslatorInterface $translator,
     ) {
     }
 
@@ -34,9 +36,9 @@ final class LoginController extends AbstractController
         $providers = $this->registry->getAvailableProviders();
 
         if (0 === count($providers)) {
-            $this->addFlash('error', 'No authentication providers available.');
+            $this->addFlash('error', $this->translator->trans('auth.no_providers'));
 
-            return $this->redirectToRoute('app_home');
+            return $this->redirectToRoute('app_index');
         }
 
         return $this->render('@MachinimaCore/login.html.twig', [
