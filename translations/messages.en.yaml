@@ -1,0 +1,95 @@
+nav:
+    feed: 'Feed'
+    categories: 'Categories'
+    authors: 'Authors'
+    notifications: 'Alerts'
+    profile: 'Profile'
+    back: 'Back'
+
+common:
+    unknown_author: 'Unknown author'
+    open_app: 'Open app'
+    unsupported_message: 'This application is intended for use in a supported environment.'
+    error_prefix: 'Error: '
+    network_error: 'Network error'
+
+auth:
+    login_title: 'Sign in'
+    login_subtitle: 'Choose a sign-in method'
+    no_providers: 'No authentication providers available.'
+
+feed:
+    title: 'Feed'
+    empty: 'The feed is empty'
+
+categories:
+    title: 'Categories'
+    empty: 'No categories found'
+    skeleton_single: 'Category'
+    category_empty: 'No projects in this category'
+
+authors:
+    title: 'Authors'
+    empty: 'No authors found'
+    channel: 'Channel'
+    follow: 'Follow'
+    unfollow: 'Unfollow'
+    projects_title: 'Author projects'
+    no_projects: 'This author has no projects yet'
+
+post:
+    project_team: 'Project team'
+    comments_title: 'Comments'
+    no_comments: 'No comments'
+    reply: 'Reply'
+    reply_placeholder: 'Reply to %name%...'
+    edit_placeholder: 'Edit comment...'
+    delete_confirm: 'Delete comment?'
+    delete_error: 'Failed to delete'
+    save_error: 'Failed to save'
+    comment_placeholder: 'Write a comment...'
+    just_now: 'Just now'
+    network_error_step: 'Network error (step: %step%): '
+
+notifications:
+    title: 'Notifications'
+    mark_read: 'Mark read'
+    item_title: 'Notification'
+    new_badge: 'New'
+    empty: 'You have no new notifications'
+
+profile:
+    title: 'Profile'
+    user_title: 'User profile'
+    role_admin: 'Administrator'
+    role_moderator: 'Moderator'
+    role_creator: 'Creator'
+    role_user: 'User'
+    stats_title: 'Statistics'
+    following_count: 'Following'
+    likes_count: 'Likes'
+    settings_title: 'Settings'
+    linked_accounts_title: 'Linked accounts'
+    linked_accounts_subtitle: 'Manage sign-in methods'
+    account_created: 'Account created'
+    unknown_date: 'Unknown'
+    public_page_title: 'Public page'
+    my_page: 'My page'
+    no_linked_page: 'No linked page'
+    author_page_title: 'Author page'
+    author_page_subtitle: 'View works and projects'
+    logout_title: 'Sign out'
+    logout_subtitle: 'End current session'
+    following_page_title: 'User following'
+    following_title: 'Following'
+    following_empty: 'Not following anyone'
+    likes_page_title: 'User likes'
+    likes_title: 'Likes'
+    likes_empty: 'No likes yet'
+
+linked_accounts:
+    title: 'Linked accounts'
+    linked_section: 'Linked'
+    add_section: 'Add account'
+    link_action: 'Link %label%'
+    empty: 'No linking methods available'

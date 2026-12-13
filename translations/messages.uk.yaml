@@ -1,0 +1,95 @@
+nav:
+    feed: 'Стрічка'
+    categories: 'Категорії'
+    authors: 'Автори'
+    notifications: 'Сповіщ.'
+    profile: 'Профіль'
+    back: 'Назад'
+
+common:
+    unknown_author: 'Автор невідомий'
+    open_app: 'Відкрити застосунок'
+    unsupported_message: 'Цей застосунок призначено для використання в підтримуваному середовищі.'
+    error_prefix: 'Помилка: '
+    network_error: 'Помилка мережі'
+
+auth:
+    login_title: 'Увійти'
+    login_subtitle: 'Оберіть спосіб входу'
+    no_providers: 'Немає доступних провайдерів автентифікації.'
+
+feed:
+    title: 'Стрічка'
+    empty: 'Стрічка порожня'
+
+categories:
+    title: 'Категорії'
+    empty: 'Категорій не знайдено'
+    skeleton_single: 'Категорія'
+    category_empty: 'В цій категорії немає проєктів'
+
+authors:
+    title: 'Автори'
+    empty: 'Авторів не знайдено'
+    channel: 'Канал'
+    follow: 'Підписатися'
+    unfollow: 'Відписатися'
+    projects_title: 'Проєкти автора'
+    no_projects: 'Цей автор ще не має проєктів'
+
+post:
+    project_team: 'Команда проєкту'
+    comments_title: 'Коментарі'
+    no_comments: 'Немає коментарів'
+    reply: 'Відповісти'
+    reply_placeholder: 'Відповідь для %name%...'
+    edit_placeholder: 'Редагувати коментар...'
+    delete_confirm: 'Видалити коментар?'
+    delete_error: 'Не вдалося видалити'
+    save_error: 'Не вдалося зберегти'
+    comment_placeholder: 'Написати коментар...'
+    just_now: 'Зараз'
+    network_error_step: 'Мережева помилка (крок: %step%): '
+
+notifications:
+    title: 'Сповіщення'
+    mark_read: 'Прочитано'
+    item_title: 'Сповіщення'
+    new_badge: 'Нове'
+    empty: 'У вас немає нових сповіщень'
+
+profile:
+    title: 'Профіль'
+    user_title: 'Профіль користувача'
+    role_admin: 'Адміністратор'
+    role_moderator: 'Модератор'
+    role_creator: 'Творець'
+    role_user: 'Користувач'
+    stats_title: 'Статистика'
+    following_count: 'Підписок'
+    likes_count: 'Вподобань'
+    settings_title: 'Налаштування'
+    linked_accounts_title: "Прив'язані акаунти"
+    linked_accounts_subtitle: 'Керуйте способами входу'
+    account_created: 'Акаунт створено'
+    unknown_date: 'Невідомо'
+    public_page_title: 'Публічна сторінка'
+    my_page: 'Моя сторінка'
+    no_linked_page: "Немає прив'язаної сторінки"
+    author_page_title: 'Сторінка автора'
+    author_page_subtitle: 'Переглянути роботи та проєкти'
+    logout_title: 'Вийти'
+    logout_subtitle: 'Завершити поточну сесію'
+    following_page_title: 'Підписки користувача'
+    following_title: 'Підписки'
+    following_empty: 'Підписок немає'
+    likes_page_title: 'Вподобання користувача'
+    likes_title: 'Вподобання'
+    likes_empty: 'Немає вподобань'
+
+linked_accounts:
+    title: "Прив'язані акаунти"
+    linked_section: "Прив'язані"
+    add_section: 'Додати акаунт'
+    link_action: "Прив'язати %label%"
+    empty: "Немає доступних способів для прив'язки"
