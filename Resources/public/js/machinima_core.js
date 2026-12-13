@@ -287,7 +287,7 @@ window.interactFeed = async function(contentId, type, btnElement) {
                 }
             }
         } else {
-            alert('Помилка: ' + data.error);
+            alert((window.I18N && window.I18N.errorPrefix ? window.I18N.errorPrefix : 'Помилка: ') + data.error);
         }
     } catch(e) {
         console.error(e);

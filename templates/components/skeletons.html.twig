@@ -1,7 +1,7 @@
 <template id="skeleton-categories">
     <div class="w-full max-w-600 mx-auto p-4">
         <div class="flex items-center justify-between mb-6 pb-3 border-b-2 border-border">
-            <h1 class="text-3xl font-bold m-0 font-unbounded tracking-tight uppercase">Категорії</h1>
+            <h1 class="text-3xl font-bold m-0 font-unbounded tracking-tight uppercase">{{ 'categories.title'|trans }}</h1>
         </div>
         {% for i in 1..5 %}
             <div class="flex items-center p-4 bg-surface rounded border-2 border-border mb-4 shadow-brutal pointer-events-none">
@@ -18,7 +18,7 @@
 <template id="skeleton-authors">
     <div class="w-full max-w-600 mx-auto p-4">
         <div class="flex items-center justify-between mb-6 pb-3 border-b-2 border-border">
-            <h1 class="text-3xl font-bold m-0 font-unbounded tracking-tight uppercase">Автори</h1>
+            <h1 class="text-3xl font-bold m-0 font-unbounded tracking-tight uppercase">{{ 'authors.title'|trans }}</h1>
         </div>
         {% for i in 1..5 %}
             <div class="flex items-center p-4 bg-surface rounded border-2 border-border mb-4 shadow-brutal pointer-events-none">
@@ -83,7 +83,7 @@
 <template id="skeleton-notifications">
     <div class="w-full max-w-600 mx-auto p-4">
         <div class="flex items-center justify-between mb-6 pb-3 border-b-2 border-border">
-            <h1 class="text-3xl font-bold m-0 font-unbounded tracking-tight uppercase">Сповіщення</h1>
+            <h1 class="text-3xl font-bold m-0 font-unbounded tracking-tight uppercase">{{ 'notifications.title'|trans }}</h1>
         </div>
         {% for i in 1..4 %}
             <div class="flex items-center p-4 bg-surface rounded border-2 border-border mb-4 shadow-brutal pointer-events-none">
@@ -100,7 +100,7 @@
 
 <template id="skeleton-author">
     <div class="sticky top-0 left-0 right-0 bg-surface border-b-2 border-border flex items-center p-4 z-90 pointer-events-none hide-on-tma">
-        <div class="font-bold flex items-center uppercase font-unbounded tracking-tight"><i data-lucide="arrow-left" class="mr-2 w-6 h-6 stroke-2.5"></i> Назад</div>
+        <div class="font-bold flex items-center uppercase font-unbounded tracking-tight"><i data-lucide="arrow-left" class="mr-2 w-6 h-6 stroke-2.5"></i> {{ 'nav.back'|trans }}</div>
     </div>
     <div class="w-full max-w-600 mx-auto p-4">
         <div class="text-center py-8 px-4 mb-8 bg-surface rounded border-2 border-border shadow-brutal pointer-events-none">
@@ -138,7 +138,7 @@
 <template id="skeleton-feed">
     <div class="w-full max-w-600 mx-auto p-4">
         <div class="flex items-center justify-between mb-6 pb-3 border-b-2 border-border">
-            <h1 class="text-3xl font-bold m-0 font-unbounded tracking-tight uppercase">Стрічка</h1>
+            <h1 class="text-3xl font-bold m-0 font-unbounded tracking-tight uppercase">{{ 'feed.title'|trans }}</h1>
         </div>
         {% for i in 1..2 %}
             <div class="bg-surface border-2 border-border rounded p-4 mb-6 shadow-brutal pointer-events-none">
@@ -166,7 +166,7 @@
 <template id="skeleton-category">
     <div class="w-full max-w-600 mx-auto p-4">
         <div class="flex items-center justify-between mb-6 pb-3 border-b-2 border-border">
-            <h1 class="text-3xl font-bold m-0 font-unbounded tracking-tight uppercase">Категорія</h1>
+            <h1 class="text-3xl font-bold m-0 font-unbounded tracking-tight uppercase">{{ 'categories.skeleton_single'|trans }}</h1>
         </div>
         {% for i in 1..2 %}
             <div class="bg-surface border-2 border-border rounded p-4 mb-6 shadow-brutal pointer-events-none">
@@ -194,7 +194,7 @@
 <template id="skeleton-profile">
     <div class="w-full max-w-600 mx-auto p-4">
         <div class="flex items-center justify-between mb-6 pb-3 border-b-2 border-border">
-            <h1 class="text-3xl font-bold m-0 font-unbounded tracking-tight uppercase">Профіль</h1>
+            <h1 class="text-3xl font-bold m-0 font-unbounded tracking-tight uppercase">{{ 'profile.title'|trans }}</h1>
         </div>
         
         <div class="text-center py-8 px-4 mb-8 bg-surface rounded border-2 border-border shadow-brutal pointer-events-none">
@@ -237,11 +237,11 @@
 
 <template id="skeleton-likes">
     <div class="sticky top-0 left-0 right-0 bg-surface border-b-2 border-border flex items-center p-4 z-90 pointer-events-none hide-on-tma">
-        <div class="font-bold flex items-center uppercase font-unbounded tracking-tight"><i data-lucide="arrow-left" class="mr-2 w-6 h-6 stroke-2.5"></i> Назад</div>
+        <div class="font-bold flex items-center uppercase font-unbounded tracking-tight"><i data-lucide="arrow-left" class="mr-2 w-6 h-6 stroke-2.5"></i> {{ 'nav.back'|trans }}</div>
     </div>
     <div class="w-full max-w-600 mx-auto p-4">
         <div class="flex items-center justify-between mb-6 pb-3 border-b-2 border-border">
-            <h1 class="text-3xl font-bold m-0 font-unbounded tracking-tight uppercase line-clamp-1">Вподобання</h1>
+            <h1 class="text-3xl font-bold m-0 font-unbounded tracking-tight uppercase line-clamp-1">{{ 'profile.likes_title'|trans }}</h1>
         </div>
         {% for i in 1..2 %}
             <div class="bg-surface border-2 border-border rounded p-4 mb-6 shadow-brutal pointer-events-none">
@@ -268,11 +268,11 @@
 
 <template id="skeleton-following">
     <div class="sticky top-0 left-0 right-0 bg-surface border-b-2 border-border flex items-center p-4 z-90 pointer-events-none hide-on-tma">
-        <div class="font-bold flex items-center uppercase font-unbounded tracking-tight"><i data-lucide="arrow-left" class="mr-2 w-6 h-6 stroke-2.5"></i> Назад</div>
+        <div class="font-bold flex items-center uppercase font-unbounded tracking-tight"><i data-lucide="arrow-left" class="mr-2 w-6 h-6 stroke-2.5"></i> {{ 'nav.back'|trans }}</div>
     </div>
     <div class="w-full max-w-600 mx-auto p-4">
         <div class="flex items-center justify-between mb-6 pb-3 border-b-2 border-border">
-            <h1 class="text-3xl font-bold m-0 font-unbounded tracking-tight uppercase line-clamp-1">Підписки</h1>
+            <h1 class="text-3xl font-bold m-0 font-unbounded tracking-tight uppercase line-clamp-1">{{ 'profile.following_title'|trans }}</h1>
         </div>
         {% for i in 1..5 %}
             <div class="flex items-center p-4 bg-surface rounded border-2 border-border mb-4 shadow-brutal pointer-events-none">
